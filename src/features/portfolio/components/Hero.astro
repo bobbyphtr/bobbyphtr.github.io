@@ -6,15 +6,16 @@
   <div class="hero-scrim" aria-hidden="true"></div>
   <div class="container">
     <div class="hero-content">
+      <p class="status"><span class="dot" aria-hidden="true"></span>Open to internship opportunities</p>
       <p class="kicker">Hello, I'm Bobby Pehtrus · 白鎮銓</p>
       <h1>
-        Software Engineer, leveling into{" "}
-        <span class="accent">smart medicine</span> &amp; health informatics.
+        Apps people trust.{" "}<br />
+        <span class="accent">Infrastructure that lasts.</span>
       </h1>
       <p class="lede">
-        I build dependable mobile and cloud software — the kind people rely
-        on every day in Southeast Asia — and I'm now applying that craft to
-        patient-facing AI in clinical and crisis contexts.
+        5 years of production iOS and platform engineering at Traveloka and
+        GetGo. Now at NTU in Smart Medicine &amp; Health Informatics, adding
+        HL7 FHIR and AI reliability.
       </p>
       <div class="cta">
         <a class="btn btn-primary" href="/bobby-pehtrus-cv-en.pdf" download>Download CV (English PDF)</a>
@@ -91,6 +92,23 @@
     display: flex;
     gap: 1rem;
     flex-wrap: wrap;
+  }
+
+  .status {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0 0 1rem;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  .dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
   }
 
   .btn {
