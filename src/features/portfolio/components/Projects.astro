@@ -1,6 +1,26 @@
 ---
 const projects = [
   {
+    title: "Mandarin Glossary — Clinical & Everyday Vocabulary",
+    subtitle: "Personal tool · live, with private sync",
+    description:
+      "A web app I use to learn clinical, technical and everyday Mandarin with spaced-repetition review. New words are imported in bulk from an AI-generated table, and sync across my devices through a private GitHub repository, so no personal data ships with the site.",
+    tags: ["Astro", "JavaScript", "Spaced Repetition", "GitHub API"],
+    image: "/glossary.png",
+    imageAlt: "Glossary review card showing 症狀通報 (zhèngzhuàng tōngbào, symptom reporting) with Again, Hard, Good and Easy buttons",
+    href: "https://github.com/bobbyphtr/bobbyphtr.github.io/tree/main/src/features/glossary",
+  },
+  {
+    title: "Local AI Transcriber — Lectures to Notes, Offline",
+    subtitle: "Personal tool · runs fully offline",
+    description:
+      "Turns long lecture recordings, including Mandarin, into a transcript, an English translation and study notes. Speech-to-text runs on whisper.cpp and a local LLM through Ollama, so no audio leaves the laptop. Each stage saves its output as it finishes, so one failure never loses the whole run.",
+    tags: ["Python", "whisper.cpp", "Ollama", "Local LLM"],
+    image: "/transcriber.svg",
+    imageAlt: "Pipeline diagram: a recording goes through whisper.cpp to a transcript, then a local LLM via Ollama produces an English translation and study notes, all running offline",
+    href: "https://github.com/bobbyphtr/transcription-local-ai",
+  },
+  {
     title: "DeepFont — Font Recognition with Deep Learning",
     subtitle: "Undergraduate thesis",
     description:
