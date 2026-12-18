@@ -7,10 +7,10 @@
   <div class="container">
     <div class="hero-content">
       <p class="status"><span class="dot" aria-hidden="true"></span>Open to collaboration opportunities</p>
-      <p class="kicker">Hello, I'm Bobby Pehtrus · 白鎮銓</p>
+      <p class="kicker">Hello, I'm Bobby Pehtrus · <span lang="zh-Hant">白鎮銓</span></p>
       <h1>
-        Apps people trust.{" "}<br />
-        <span class="accent">Infrastructure that lasts.</span>
+        Apps people trust{" "}<br />
+        <span class="second">Infrastructure that lasts</span>
       </h1>
       <p class="lede">
         5 years as a software engineer at Traveloka and GetGo, building mobile
@@ -18,7 +18,7 @@
         learning to bring AI into health apps reliably.
       </p>
       <div class="cta">
-        <a class="btn btn-primary" href="/bobby-pehtrus-cv-en.pdf" download>Download CV (English PDF)</a>
+        <a class="btn btn-primary" href="/bobby-pehtrus-cv-en.pdf" download>Download CV</a>
         <a class="btn btn-ghost" href="#contact">Get in touch</a>
       </div>
     </div>
@@ -36,14 +36,10 @@
 
   .hero-bg {
     position: absolute;
-    top: -40%;
-    bottom: -40%;
-    left: 0;
-    right: 0;
+    inset: 0;
     background-image: url("/images/profile.jpg");
     background-size: cover;
     background-position: center 30%;
-    will-change: transform;
     z-index: 0;
   }
 
@@ -62,50 +58,48 @@
   }
 
   .hero-content {
-    max-width: 40rem;
-    padding: 8rem 0 7rem;
+    max-width: 640px;
+    padding: 128px 0 112px;
   }
 
   .hero h1 {
-    margin: 0 0 1.25rem;
-    font-size: 3rem;
-    line-height: 1.12;
+    margin: 0 0 20px;
+    font-size: 52px;
+    line-height: 1.08;
     letter-spacing: -0.02em;
-    font-weight: 700;
+    font-weight: 500;
   }
 
-  .accent {
-    background: linear-gradient(90deg, var(--accent), var(--peach));
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
+  .second {
+    color: var(--muted);
   }
 
   .lede {
-    margin: 0 0 2.25rem;
-    max-width: 34rem;
+    margin: 0 0 36px;
+    max-width: 576px;
     color: var(--muted);
-    font-size: 1.15rem;
+    font-size: 19px;
+    line-height: 1.55;
   }
 
   .cta {
     display: flex;
-    gap: 1rem;
+    gap: 12px;
     flex-wrap: wrap;
   }
 
   .status {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    margin: 0 0 1rem;
+    gap: 8px;
+    margin: 0 0 16px;
     color: var(--muted);
-    font-size: 0.95rem;
+    font-size: 15px;
   }
 
   .dot {
-    width: 0.5rem;
-    height: 0.5rem;
+    width: 8px;
+    height: 8px;
     border-radius: 50%;
     background: var(--accent);
     flex-shrink: 0;
@@ -113,11 +107,16 @@
 
   .btn {
     display: inline-block;
-    padding: 0.7rem 1.4rem;
+    padding: 12px 20px;
     border-radius: 8px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: background 0.15s ease, border-color 0.15s ease;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease);
+  }
+
+  .btn:hover {
+    text-decoration: none;
   }
 
   .btn-primary {
@@ -127,19 +126,18 @@
 
   .btn-primary:hover {
     background: #cfc3f7;
-    text-decoration: none;
   }
 
   .btn-ghost {
     border: 1px solid rgba(240, 242, 239, 0.35);
     background: rgba(10, 15, 13, 0.4);
     color: var(--text);
+    padding: 11px 19px;
   }
 
   .btn-ghost:hover {
     border-color: var(--accent);
     color: var(--accent);
-    text-decoration: none;
   }
 
   @media (max-width: 640px) {
@@ -148,32 +146,15 @@
     }
 
     .hero-content {
-      padding: 6rem 0 5rem;
+      padding: 96px 0 80px;
     }
 
     .hero h1 {
-      font-size: 2.2rem;
+      font-size: 38px;
+    }
+
+    .lede {
+      font-size: 17px;
     }
   }
 </style>
-
-<script>
-  const bg = document.querySelector(".hero-bg");
-  if (bg && window.matchMedia("(prefers-reduced-motion: no-preference)").matches) {
-    let raf = null;
-    const update = () => {
-      const y = window.scrollY;
-      if (y < window.innerHeight * 1.2) {
-        bg.style.transform = `translateY(${y * 0.3}px)`;
-      }
-    };
-    window.addEventListener(
-      "scroll",
-      () => {
-        if (!raf) raf = requestAnimationFrame(() => { update(); raf = null; });
-      },
-      { passive: true }
-    );
-    update();
-  }
-</script>

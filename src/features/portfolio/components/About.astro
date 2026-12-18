@@ -16,16 +16,16 @@
       <div class="content">
         <div class="section-head">
           <p class="kicker">About</p>
-          <h2 class="section-title">Engineer by trade, health-tech by direction.</h2>
+          <h2 class="section-title">Software Engineer, Towards Mobile Edge AI and Healthtech</h2>
         </div>
         <div class="prose">
           <p>
-            I'm Bobby — an experienced iOS developer with a track record of
+            I'm Bobby, an experienced iOS developer with a track record of
             improving both developer experience and user experience, promoting
             app quality and visibility through tooling and automation.
           </p>
           <p>
-            Across Traveloka and GetGo, I shipped consumer products at scale —
+            Across Traveloka and GetGo, I shipped consumer products at scale:
             core mobile infrastructure, SwiftUI modernization, vehicle
             telematics, and cloud observability. That grounding in dependable,
             mass-market software is what I bring to health: patients can't wait
@@ -33,9 +33,10 @@
           </p>
           <p>
             Now a Master's student at NTU in Smart Medicine &amp; Health
-            Informatics, I'm applying AI to clinical and public-health problems —
-            on-device triage, population monitoring, and edge AI that works
-            even offline.
+            Informatics, I'm building mobile tools and infrastructure that make
+            clinical work easier for care teams and keep patients connected with
+            their loved ones. My focus is on-device triage, population
+            monitoring, and edge AI that works even offline.
           </p>
           <p class="sig">
             Off the clock? I love to travel, and I would gladly walk a long way
@@ -51,7 +52,7 @@
   .split {
     display: grid;
     grid-template-columns: minmax(0, 5fr) 7fr;
-    gap: 3rem;
+    gap: 48px;
     align-items: start;
   }
 
@@ -65,15 +66,12 @@
     width: 100%;
     height: auto;
     border-radius: 14px;
-    border: 2px solid var(--accent);
-    padding: 4px;
-    background: var(--surface);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.45);
+    border: 1px solid var(--border);
   }
 
   .prose {
     display: grid;
-    gap: 1.1rem;
+    gap: 16px;
   }
 
   .prose p {
@@ -81,16 +79,15 @@
     color: var(--muted);
   }
 
-  .sig {
-    padding-top: 0.5rem;
-    color: var(--text) !important;
-    font-style: italic;
+  .prose .sig {
+    padding-top: 8px;
+    color: var(--text);
   }
 
   @media (max-width: 720px) {
     .split {
       grid-template-columns: 1fr;
-      gap: 2rem;
+      gap: 32px;
     }
 
     .photo-wrap {

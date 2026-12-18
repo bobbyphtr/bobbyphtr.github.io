@@ -11,7 +11,7 @@ const links = [
   <div class="container">
     <div class="section-head">
       <p class="kicker">Contact</p>
-      <h2 class="section-title">Let's build something.</h2>
+      <h2 class="section-title">Let's build something</h2>
     </div>
     <p class="lede">
       Open to internships and collaborations in health AI, mobile, and
@@ -21,35 +21,39 @@ const links = [
       <a class="btn btn-primary" href="mailto:bobbypehtrus2@gmail.com">
         Email me
       </a>
-      {
-        links.map((l) => (
-          <a class="btn btn-ghost" href={l.href} target="_blank" rel="noreferrer">{l.label}</a>
-        ))
-      }
+      <nav class="links" aria-label="Profiles">
+        {
+          links.map((l) => (
+            <a href={l.href} target="_blank" rel="noreferrer">{l.label}</a>
+          ))
+        }
+      </nav>
     </div>
   </div>
 </section>
 
 <style>
   .lede {
-    margin: 0 0 2rem;
-    max-width: 34rem;
+    margin: 0 0 32px;
+    max-width: 544px;
     color: var(--muted);
   }
 
   .actions {
     display: flex;
-    gap: 1rem;
+    align-items: center;
+    gap: 32px;
     flex-wrap: wrap;
   }
 
   .btn {
     display: inline-block;
-    padding: 0.7rem 1.4rem;
+    padding: 12px 20px;
     border-radius: 8px;
-    font-weight: 600;
-    font-size: 0.95rem;
-    transition: background 0.15s ease, border-color 0.15s ease;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    transition: background-color 150ms var(--ease);
   }
 
   .btn-primary {
@@ -62,14 +66,18 @@ const links = [
     text-decoration: none;
   }
 
-  .btn-ghost {
-    border: 1px solid var(--border);
-    color: var(--text);
+  .links {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
   }
 
-  .btn-ghost:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-    text-decoration: none;
+  .links a {
+    color: var(--muted);
+    font-size: 15px;
+  }
+
+  .links a:hover {
+    color: var(--text);
   }
 </style>

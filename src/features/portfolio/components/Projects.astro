@@ -11,7 +11,7 @@ const projects = [
     href: "https://github.com/bobbyphtr/biolint",
   },
   {
-    title: "Mandarin Glossary — Clinical & Everyday Vocabulary",
+    title: "Mandarin Glossary: Clinical & Everyday Vocabulary",
     subtitle: "Personal tool · live, with private sync",
     description:
       "A web app I use to learn clinical, technical and everyday Mandarin with spaced-repetition review. New words are imported in bulk from an AI-generated table, and sync across my devices through a private GitHub repository, so no personal data ships with the site.",
@@ -21,7 +21,7 @@ const projects = [
     href: "https://github.com/bobbyphtr/bobbyphtr.github.io/tree/main/src/features/glossary",
   },
   {
-    title: "Local AI Transcriber — Lectures to Notes, Offline",
+    title: "Local AI Transcriber: Lectures to Notes, Offline",
     subtitle: "Personal tool · runs fully offline",
     description:
       "Turns long lecture recordings, including Mandarin, into a transcript, an English translation and study notes. Speech-to-text runs on whisper.cpp and a local LLM through Ollama, so no audio leaves the laptop. Each stage saves its output as it finishes, so one failure never loses the whole run.",
@@ -31,7 +31,7 @@ const projects = [
     href: "https://github.com/bobbyphtr/transcription-local-ai",
   },
   {
-    title: "DeepFont — Font Recognition with Deep Learning",
+    title: "DeepFont: Font Recognition with Deep Learning",
     subtitle: "Undergraduate thesis",
     description:
       "An implementation of the DeepFont architecture: a CNN with a stacked convolutional autoencoder, trained on 500 font classes and ~1.7M synthetic image patches. It reached 87% training accuracy and 78.6% average accuracy across three test sets, and runs inside a C# Windows Forms app where designers drag in an image and get the top matching fonts.",
@@ -47,7 +47,7 @@ const projects = [
   <div class="container">
     <div class="section-head">
       <p class="kicker">Projects</p>
-      <h2 class="section-title">Things I've built.</h2>
+      <h2 class="section-title">Things I've built</h2>
     </div>
     <div class="grid">
       {
@@ -78,7 +78,7 @@ const projects = [
   .grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.25rem;
+    gap: 20px;
   }
 
   .grid:has(.card:only-child) {
@@ -93,13 +93,12 @@ const projects = [
     border: 1px solid var(--border);
     border-radius: 14px;
     overflow: hidden;
-    transition: border-color 0.15s ease, transform 0.15s ease;
+    transition: border-color 150ms var(--ease);
   }
 
   .card:hover {
     border-color: rgba(183, 166, 240, 0.45);
     text-decoration: none;
-    transform: translateY(-2px);
   }
 
   .banner-wrap {
@@ -113,56 +112,51 @@ const projects = [
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.3s ease;
-  }
-
-  .card:hover .banner {
-    transform: scale(1.04);
   }
 
   .meta {
-    padding: 1.4rem 1.7rem 0;
+    padding: 24px 24px 0;
   }
 
   .title {
-    margin: 0 0 0.25rem;
-    font-size: 1.2rem;
-    font-weight: 600;
+    margin: 0 0 4px;
+    font-size: 20px;
+    line-height: 1.35;
+    font-weight: 500;
   }
 
   .subtitle {
     margin: 0;
     color: var(--accent);
-    font-size: 0.85rem;
-    font-weight: 500;
+    font-size: 14px;
   }
 
   .description {
-    margin: 1rem 1.7rem 1.4rem;
+    margin: 16px 24px 24px;
     color: var(--muted);
-    font-size: 0.98rem;
+    font-size: 16px;
     flex: 1;
   }
 
   .tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
-    padding: 0 1.7rem 1.4rem;
+    gap: 8px;
+    padding: 0 24px 24px;
   }
 
   .tag {
-    padding: 0.25rem 0.7rem;
+    padding: 2px 8px;
     border: 1px solid var(--border);
-    border-radius: 999px;
-    font-size: 0.8rem;
+    border-radius: 6px;
+    font-size: 13px;
     color: var(--muted);
   }
 
   .note {
-    margin: 1.5rem 0 0;
+    margin: 24px 0 0;
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: 15px;
   }
 
   @media (max-width: 640px) {

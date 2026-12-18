@@ -4,22 +4,25 @@ const roles = [
     company: "National Taiwan University",
     org: "Department of Smart Medicine & Health Informatics",
     logo: "/logos/ntu.svg",
-    period: "2026 — present",
-    role: "M.S. Candidate — Smart Medicine & Health Informatics",
+    period: "2026 - 2028 (expected)",
+    role: "M.S. Candidate, Smart Medicine & Health Informatics",
     points: [
       "Researching edge AI for medical intelligence: offline triage, population monitoring, and device-to-device applications.",
+      "2nd place, NTU Smart MHI Proposal Contest (2026), for an on-device AI triage tool that helps migrant home caregivers in Taiwan judge when older adults with influenza-like illness need medical attention.",
+      "Coursework: AI in Intelligent Medicine (ICU mortality prediction with PhysioNet 2012), Introduction to Biomedical Informatics, Problem Solving Programming for Bioinformatics.",
     ],
   },
   {
     company: "GetGo Carsharing",
     org: "Singapore",
     logo: "/logos/getgo.png",
-    period: "Dec 2024 — Jul 2026",
-    role: "Software Engineer — iOS",
+    period: "Dec 2024 - Jul 2026",
+    role: "Software Engineer, iOS",
     points: [
       "Oversaw telematics integration of 3,000 vehicles, with 99% crash-free sessions.",
       "Delivered the full revamp of the operator app used by car vendors and internal operators to maintain the vehicle fleet.",
-      "Migrated the map-based home screen (full-screen map, floating search, popups) to SwiftUI with a layer-based architecture.",
+      "Migrated the map-based home screen (full-screen map, floating search, popups) to SwiftUI by designing a layer-based architecture.",
+      "Built a reusable countdown promo banner shown across key customer screens for all GetGo customers.",
       "Adopted Kotlin Multiplatform, cutting code duplication and improving long-term maintainability across iOS & Android.",
       "Owned planning, maintenance, deployment and cross-team delivery for the iOS apps.",
     ],
@@ -28,14 +31,15 @@ const roles = [
     company: "Traveloka",
     org: "Southeast Asia",
     logo: "/logos/traveloka.png",
-    period: "Oct 2021 — Dec 2024",
-    role: "Software Engineer — Core Mobile",
+    period: "Oct 2021 - Dec 2024",
+    role: "Software Engineer, Core Mobile",
     points: [
       "Improved app launch time by 50% using Xcode Profiler.",
       "Led SwiftUI integration across product teams, reaching 50% adoption in UI modules and 100% engineer participation.",
       "Improved build-time and app health visibility with AWS Lambda and Datadog integration.",
       "Maintained CI/CD pipelines and build integrity for the core app modules.",
       "Designed brand-aligned UI components shared across the app, using both SwiftUI and UIKit.",
+      "Helped write guidelines for adopting unit and UI tests for SwiftUI, and Combine for faster development.",
       "Received the \"Best Code Reviewer\" award.",
     ],
   },
@@ -43,10 +47,11 @@ const roles = [
     company: "RUPI Digital",
     org: "Indonesia",
     logo: "/logos/rupi.png",
-    period: "2020 — 2021",
+    period: "2020 - 2021",
     role: "iOS Developer",
     points: [
       "Built a production iOS app from scratch with MVVM+C, reusable UI components, and REST API integration.",
+      "Built custom UI features and functionality with native UIKit.",
       "Resolved bugs and issues across two iOS applications.",
     ],
   },
@@ -57,7 +62,7 @@ const roles = [
   <div class="container">
     <div class="section-head">
       <p class="kicker">Experience</p>
-      <h2 class="section-title">Where I've built.</h2>
+      <h2 class="section-title">Where I've built</h2>
     </div>
     <div class="timeline">
       {
@@ -67,16 +72,12 @@ const roles = [
               <img src={r.logo} alt={`${r.company} logo`} loading="lazy" />
             </div>
             <div class="body">
-              <div class="row">
-                <div>
-                  <p class="period">{r.period}</p>
-                  <h3 class="role">{r.role}</h3>
-                  <p class="org">
-                    {r.company}
-                    <span class="muted"> · {r.org}</span>
-                  </p>
-                </div>
-              </div>
+              <p class="period">{r.period}</p>
+              <h3 class="role">{r.role}</h3>
+              <p class="org">
+                {r.company}
+                <span class="muted"> · {r.org}</span>
+              </p>
               <ul class="points">
                 {r.points.map((p) => (
                   <li>{p}</li>
@@ -94,13 +95,9 @@ const roles = [
           <img src="/logos/ciputra.png" alt="Universitas Ciputra logo" loading="lazy" />
         </div>
         <div class="body">
-          <div class="row">
-            <div>
-              <p class="period">2016 — 2020</p>
-              <h3 class="role">Bachelor of Computer Science</h3>
-              <p class="org">Universitas Ciputra · <span class="muted">GPA 3.91</span></p>
-            </div>
-          </div>
+          <p class="period">2016 - 2020</p>
+          <h3 class="role">Bachelor of Computer Science</h3>
+          <p class="org">Universitas Ciputra · <span class="muted">GPA 3.91</span></p>
           <ul class="points">
             <li>Apple Developer Academy graduate (2019).</li>
             <li>Undergrad thesis: deep-learning font classifier with CNN + autoencoder.</li>
@@ -118,27 +115,26 @@ const roles = [
   .timeline,
   .edu {
     display: grid;
-    gap: 1.25rem;
+    gap: 20px;
   }
 
   .edu {
-    margin-top: 2.5rem;
+    margin-top: 48px;
   }
 
   .edu-title {
-    margin: 0 0 -0.2rem;
-    font-size: 1.4rem;
-    font-weight: 700;
-    letter-spacing: -0.01em;
+    margin: 0 0 -4px;
+    font-size: 22px;
+    font-weight: 500;
   }
 
   .card {
     display: flex;
-    gap: 1.4rem;
+    gap: 20px;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 12px;
-    padding: 1.6rem 1.7rem;
+    padding: 24px;
   }
 
   .logo {
@@ -167,33 +163,25 @@ const roles = [
     min-width: 0;
   }
 
-  .row {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-
   .period {
-    margin: 0 0 0.35rem;
-    color: var(--accent);
-    font-size: 0.8rem;
-    font-weight: 600;
-    letter-spacing: 0.03em;
-    text-transform: uppercase;
+    margin: 0 0 4px;
+    color: var(--muted);
+    font-family: var(--mono);
+    font-size: 13px;
+    line-height: 20px;
   }
 
   .role {
-    margin: 0 0 0.35rem;
-    font-size: 1.15rem;
-    font-weight: 600;
+    margin: 0 0 4px;
+    font-size: 19px;
+    line-height: 1.35;
+    font-weight: 500;
   }
 
   .org {
     margin: 0;
     color: var(--text);
-    font-size: 0.95rem;
-    font-weight: 500;
+    font-size: 15px;
   }
 
   .muted {
@@ -201,16 +189,16 @@ const roles = [
   }
 
   .points {
-    margin: 0.9rem 0 0;
+    margin: 16px 0 0;
     padding: 0;
     list-style: none;
     display: grid;
-    gap: 0.5rem;
+    gap: 8px;
   }
 
   .points li {
     position: relative;
-    padding-left: 1.1rem;
+    padding-left: 16px;
     color: var(--muted);
   }
 
@@ -218,23 +206,24 @@ const roles = [
     content: "";
     position: absolute;
     left: 0;
-    top: 0.62em;
-    width: 6px;
-    height: 6px;
+    top: 0.68em;
+    width: 4px;
+    height: 4px;
     border-radius: 50%;
-    background: linear-gradient(90deg, var(--accent), var(--peach));
+    background: var(--muted);
   }
 
   .note {
-    margin: 1.5rem 0 0;
+    margin: 24px 0 0;
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: 15px;
   }
 
   @media (max-width: 640px) {
     .card {
       flex-direction: column;
-      gap: 0.9rem;
+      gap: 16px;
+      padding: 20px;
     }
   }
 </style>
