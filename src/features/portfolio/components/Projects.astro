@@ -1,6 +1,16 @@
 ---
 const projects = [
   {
+    title: "biolint: Pre-flight Linter for Bioinformatics Files",
+    subtitle: "Command-line tool",
+    description:
+      "Small formatting bugs in FASTA, FASTQ, BED/GFF/GTF and CSV/TSV files, like Windows line endings, duplicate IDs or gene names Excel turned into dates, slip through silently and make downstream pipelines fail. biolint catches them before the run with a C scanner and Python checkers behind one CLI, and its --fix mode writes a cleaned copy without touching the original.",
+    tags: ["C", "Python", "CLI", "Bioinformatics"],
+    image: "/biolint.svg",
+    imageAlt: "Diagram: FASTA, FASTQ, BED/GFF/GTF and CSV/TSV files go into biolint (a C FASTA scanner plus Python checkers), which produces a lint report with exit codes, a cleaned copy via --fix, and a manual-review list for ambiguous errors",
+    href: "https://github.com/bobbyphtr/biolint",
+  },
+  {
     title: "Mandarin Glossary — Clinical & Everyday Vocabulary",
     subtitle: "Personal tool · live, with private sync",
     description:

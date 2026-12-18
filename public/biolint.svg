@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" font-family="Inter, -apple-system, system-ui, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5d6b64"/>
+    </marker>
+  </defs>
+  <rect width="960" height="540" fill="#0c1210"/>
+
+  <text x="70" y="98" font-size="20" font-weight="600" letter-spacing="3" fill="#a3b3ab">PRE-FLIGHT CHECK</text>
+
+  <!-- 1. Input formats -->
+  <rect x="70" y="130" width="190" height="60" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="165" y="168" text-anchor="middle" font-size="22" font-weight="600" fill="#eef2ef">FASTA</text>
+  <rect x="70" y="210" width="190" height="60" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="165" y="248" text-anchor="middle" font-size="22" font-weight="600" fill="#eef2ef">FASTQ</text>
+  <rect x="70" y="290" width="190" height="60" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="165" y="328" text-anchor="middle" font-size="22" font-weight="600" fill="#eef2ef">BED · GFF · GTF</text>
+  <rect x="70" y="370" width="190" height="60" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="165" y="408" text-anchor="middle" font-size="22" font-weight="600" fill="#eef2ef">CSV · TSV</text>
+
+  <!-- 2. biolint -->
+  <rect x="340" y="200" width="230" height="160" rx="14" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="455" y="262" text-anchor="middle" font-size="32" font-weight="700" fill="#b7a6f0">biolint</text>
+  <text x="455" y="298" text-anchor="middle" font-size="20" fill="#a3b3ab">C FASTA scanner</text>
+  <text x="455" y="326" text-anchor="middle" font-size="20" fill="#a3b3ab">+ Python checkers</text>
+
+  <!-- 3. Outputs -->
+  <rect x="650" y="150" width="240" height="70" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="770" y="182" text-anchor="middle" font-size="22" font-weight="600" fill="#eef2ef">Lint report</text>
+  <text x="770" y="207" text-anchor="middle" font-size="17" fill="#a3b3ab">exit 0 · 1 · 2</text>
+  <rect x="650" y="245" width="240" height="70" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="770" y="277" text-anchor="middle" font-size="22" font-weight="600" fill="#f5c6a8">--fix</text>
+  <text x="770" y="302" text-anchor="middle" font-size="17" fill="#a3b3ab">writes a .clean copy</text>
+  <rect x="650" y="340" width="240" height="70" rx="12" fill="#0f1613" stroke="#24302b" stroke-width="2"/>
+  <text x="770" y="372" text-anchor="middle" font-size="22" font-weight="600" fill="#eef2ef">Manual review</text>
+  <text x="770" y="397" text-anchor="middle" font-size="17" fill="#a3b3ab">ambiguous, never guessed</text>
+
+  <text x="480" y="480" text-anchor="middle" font-size="18" fill="#5d6b64">raw input files are never overwritten</text>
+
+  <!-- Arrows -->
+  <g stroke="#5d6b64" stroke-width="2.5" fill="none" marker-end="url(#arrow)">
+    <path d="M262 160 C 300 160, 305 240, 336 250"/>
+    <line x1="262" y1="240" x2="336" y2="265"/>
+    <line x1="262" y1="320" x2="336" y2="295"/>
+    <path d="M262 400 C 300 400, 305 320, 336 310"/>
+    <path d="M572 250 C 610 240, 615 185, 646 185"/>
+    <line x1="572" y1="280" x2="646" y2="280"/>
+    <path d="M572 310 C 610 320, 615 375, 646 375"/>
+  </g>
+</svg>
